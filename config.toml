@@ -87,7 +87,7 @@ weight = 90
 
 
 [params]
-sitename = "mdxabu"
+sitename = "Abu's Site"
 defaultColor = "light"
 description = ""
 mainSections = ['posts']
