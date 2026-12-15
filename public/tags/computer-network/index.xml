@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Computer Network on Mohamed Abdullah</title>
-    <link>http://localhost:1313/tags/computer-network/</link>
+    <link>http://localhost:60271/tags/computer-network/</link>
     <description>Recent content in Computer Network on Mohamed Abdullah</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 09 Dec 2025 12:26:07 +0530</lastBuildDate><atom:link href="http://localhost:1313/tags/computer-network/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 09 Dec 2025 12:26:07 +0530</lastBuildDate><atom:link href="http://localhost:60271/tags/computer-network/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>NetResSim: Evaluating Internet Resilience using RIPE Atlas</title>
-      <link>http://localhost:1313/projects/nestressim/</link>
+      <link>http://localhost:60271/projects/nestressim/</link>
       <pubDate>Tue, 09 Dec 2025 12:26:07 +0530</pubDate>
       
-      <guid>http://localhost:1313/projects/nestressim/</guid>
+      <guid>http://localhost:60271/projects/nestressim/</guid>
       
       <description>&lt;p&gt;This project examines the impact of simulated regional network disruptions on Internet performance using real-world measurement data. The goal is to understand how large-scale events can influence Internet connectivity and routing dynamics, and to evaluate the resilience of Internet infrastructure under stress.&lt;/p&gt;
 &lt;h1 id=&#34;network-resilience-event-analysis&#34;&gt;Network Resilience Event Analysis&lt;/h1&gt;
