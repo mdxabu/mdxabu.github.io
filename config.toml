@@ -29,52 +29,58 @@ name = 'Home'
 url = '/'
 weight = 10
 
-[[menu.main]]
-pageRef = "about"
-name = 'About'
-url = '/about'
-weight = 20
+# [[menu.main]]
+# pageRef = "about"
+# name = 'About'
+# url = '/about'
+# weight = 20
 
 [[menu.main]]
 pageRef = "techlog"
 name = 'Tech Log'
 url = '/techlog'
-weight = 30
+weight = 20
 
 [[menu.main]]
 pageRef = "projects"
 name = 'Projects'
 url = '/projects/'
-weight = 40
+weight = 30
 
 [[menu.main]]
 pageRef = "research"
 name = 'Research'
 url = '/research'
-weight = 50
+weight = 40
 
 [[menu.main]]
 pageRef = "posts"
-name = 'Musings'
+name = 'Blogs'
 url = '/posts/'
-weight = 60
+weight = 50
 
 [[menu.main]]
 pageRef = "news"
 name = 'News'
 url = '/news'
-weight = 70
+weight = 60
 
 [[menu.main]]
 pageRef = "gallery"
 name = 'Gallery'
 url = '/gallery/'
-weight = 80
+weight = 70
 
 [[menu.main]]
 pageRef = "tags"
 name = 'Tags'
 url = '/tags/'
+weight = 80
+
+[[menu.main]]
+pageRef = "subscribe"
+name = 'Subscribe'
+url = 'https://mohamed-abdullahs-newsletter.beehiiv.com/'
 weight = 90
 
 
