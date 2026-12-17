@@ -2,255 +2,270 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:60271/posts/choose-yourself/</loc>
+    <loc>http://localhost:1313/techlog/twich/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/cli/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/golang/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/open-source/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/techlog/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/twitch/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/youtube/</loc>
+    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/choose-yourself/</loc>
     <lastmod>2026-12-13T00:09:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/mental-health/</loc>
+    <loc>http://localhost:1313/tags/mental-health/</loc>
     <lastmod>2026-12-13T00:09:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/</loc>
+    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-12-13T00:09:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/</loc>
+    <loc>http://localhost:1313/tags/slice-of-life/</loc>
     <lastmod>2026-12-13T00:09:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/slice-of-life/</loc>
-    <lastmod>2026-12-13T00:09:43+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:60271/tags/</loc>
-    <lastmod>2026-12-13T00:09:43+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:60271/posts/acceptance/</loc>
+    <loc>http://localhost:1313/posts/acceptance/</loc>
     <lastmod>2026-11-20T21:04:49+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/what-am-i-doing/</loc>
+    <loc>http://localhost:1313/posts/what-am-i-doing/</loc>
     <lastmod>2026-10-25T21:22:54+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/life-stuck-in-a-room/</loc>
+    <loc>http://localhost:1313/posts/life-stuck-in-a-room/</loc>
     <lastmod>2026-10-20T16:50:22+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/live-with-what-you-have/</loc>
+    <loc>http://localhost:1313/posts/live-with-what-you-have/</loc>
     <lastmod>2026-09-30T00:35:18+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/when_life_doesnt_go_the_way_you_dreamed/</loc>
+    <loc>http://localhost:1313/posts/when_life_doesnt_go_the_way_you_dreamed/</loc>
     <lastmod>2026-09-23T14:52:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/some-damn-silence/</loc>
+    <loc>http://localhost:1313/posts/some-damn-silence/</loc>
     <lastmod>2026-09-10T23:09:58+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/ripe-atlas/</loc>
+    <loc>http://localhost:1313/techlog/ripe-atlas/</loc>
     <lastmod>2026-09-09T14:21:02+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/</loc>
-    <lastmod>2026-09-09T14:21:02+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:60271/tags/ai/</loc>
+    <loc>http://localhost:1313/tags/ai/</loc>
     <lastmod>2026-09-04T21:12:55+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/code/</loc>
+    <loc>http://localhost:1313/tags/code/</loc>
     <lastmod>2026-09-04T21:12:55+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/development/</loc>
+    <loc>http://localhost:1313/tags/development/</loc>
     <lastmod>2026-09-04T21:12:55+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/ai-lazy/</loc>
+    <loc>http://localhost:1313/techlog/ai-lazy/</loc>
     <lastmod>2026-09-04T21:12:55+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/rebirth/</loc>
+    <loc>http://localhost:1313/posts/rebirth/</loc>
     <lastmod>2026-08-18T22:30:24+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/podhum-da/</loc>
+    <loc>http://localhost:1313/posts/podhum-da/</loc>
     <lastmod>2026-07-16T22:14:35+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/caste-system/</loc>
+    <loc>http://localhost:1313/tags/caste-system/</loc>
     <lastmod>2026-06-16T16:00:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/equality/</loc>
+    <loc>http://localhost:1313/tags/equality/</loc>
     <lastmod>2026-06-16T16:00:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/marginalized-communities/</loc>
+    <loc>http://localhost:1313/tags/marginalized-communities/</loc>
     <lastmod>2026-06-16T16:00:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/social-justice/</loc>
+    <loc>http://localhost:1313/tags/social-justice/</loc>
     <lastmod>2026-06-16T16:00:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/sociology/</loc>
+    <loc>http://localhost:1313/tags/sociology/</loc>
     <lastmod>2026-06-16T16:00:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/untouchables/</loc>
+    <loc>http://localhost:1313/posts/untouchables/</loc>
     <lastmod>2026-06-16T16:00:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/still-here/</loc>
+    <loc>http://localhost:1313/posts/still-here/</loc>
     <lastmod>2026-06-12T16:21:47+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/sonna-kelunga-da/</loc>
+    <loc>http://localhost:1313/posts/sonna-kelunga-da/</loc>
     <lastmod>2026-05-01T11:07:52+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/unemployment-3/</loc>
+    <loc>http://localhost:1313/posts/unemployment-3/</loc>
     <lastmod>2026-04-22T20:17:51+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/hardship/</loc>
+    <loc>http://localhost:1313/posts/hardship/</loc>
     <lastmod>2026-03-28T17:43:07+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/not-enough/</loc>
+    <loc>http://localhost:1313/posts/not-enough/</loc>
     <lastmod>2026-03-06T15:34:42+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/present/</loc>
+    <loc>http://localhost:1313/posts/present/</loc>
     <lastmod>2026-02-21T17:20:47+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/nalla-iruppen/</loc>
+    <loc>http://localhost:1313/posts/nalla-iruppen/</loc>
     <lastmod>2026-01-22T11:01:26+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/app/</loc>
+    <loc>http://localhost:1313/tags/app/</loc>
     <lastmod>2026-01-05T17:02:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/social-awareness/</loc>
+    <loc>http://localhost:1313/tags/social-awareness/</loc>
     <lastmod>2026-01-05T17:02:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/when-ai-crosses-the-line/</loc>
+    <loc>http://localhost:1313/techlog/when-ai-crosses-the-line/</loc>
     <lastmod>2026-01-05T17:02:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/nalla-iruppom/</loc>
+    <loc>http://localhost:1313/posts/nalla-iruppom/</loc>
     <lastmod>2026-01-01T21:11:32+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/community/</loc>
+    <loc>http://localhost:1313/tags/community/</loc>
     <lastmod>2025-12-31T20:56:35+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/opensource2025/</loc>
+    <loc>http://localhost:1313/techlog/opensource2025/</loc>
     <lastmod>2025-12-31T20:56:35+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/open-source/</loc>
-    <lastmod>2025-12-31T20:56:35+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:60271/techlog/ai-patterns/</loc>
+    <loc>http://localhost:1313/techlog/ai-patterns/</loc>
     <lastmod>2025-12-31T17:09:31+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/be-grateful-ii/</loc>
+    <loc>http://localhost:1313/posts/be-grateful-ii/</loc>
     <lastmod>2025-12-29T18:37:44+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/2025-oss/</loc>
+    <loc>http://localhost:1313/techlog/2025-oss/</loc>
     <lastmod>2025-12-14T10:45:48+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/enna-panrathune-therlaye/</loc>
+    <loc>http://localhost:1313/posts/enna-panrathune-therlaye/</loc>
     <lastmod>2025-12-10T23:19:49+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/computer-network/</loc>
+    <loc>http://localhost:1313/tags/computer-network/</loc>
     <lastmod>2025-12-09T12:26:07+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/projects/nestressim/</loc>
+    <loc>http://localhost:1313/projects/nestressim/</loc>
     <lastmod>2025-12-09T12:26:07+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/projects/</loc>
+    <loc>http://localhost:1313/projects/</loc>
     <lastmod>2025-12-09T12:26:07+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/education/</loc>
+    <loc>http://localhost:1313/tags/education/</loc>
     <lastmod>2025-12-06T20:37:34+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/uni-scams/</loc>
+    <loc>http://localhost:1313/posts/uni-scams/</loc>
     <lastmod>2025-12-06T20:37:34+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/no-respect/</loc>
+    <loc>http://localhost:1313/posts/no-respect/</loc>
     <lastmod>2025-12-04T21:13:37+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/ide/</loc>
+    <loc>http://localhost:1313/tags/ide/</loc>
     <lastmod>2025-12-03T19:54:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/zed/</loc>
+    <loc>http://localhost:1313/techlog/zed/</loc>
     <lastmod>2025-12-03T19:54:57+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/google-summer-of-code/</loc>
+    <loc>http://localhost:1313/tags/google-summer-of-code/</loc>
     <lastmod>2025-11-25T11:11:03+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/gsoc/</loc>
+    <loc>http://localhost:1313/techlog/gsoc/</loc>
     <lastmod>2025-11-25T11:11:03+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/pray-and-move/</loc>
+    <loc>http://localhost:1313/posts/pray-and-move/</loc>
     <lastmod>2025-11-20T22:11:48+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/unfinished-journey/</loc>
+    <loc>http://localhost:1313/posts/unfinished-journey/</loc>
     <lastmod>2025-11-13T21:57:49+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/java/</loc>
+    <loc>http://localhost:1313/tags/java/</loc>
     <lastmod>2025-11-06T13:42:21+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/sdkman/</loc>
+    <loc>http://localhost:1313/techlog/sdkman/</loc>
     <lastmod>2025-11-06T13:42:21+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/unemployment-2/</loc>
+    <loc>http://localhost:1313/posts/unemployment-2/</loc>
     <lastmod>2025-10-18T22:38:04+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/mvn101/</loc>
+    <loc>http://localhost:1313/techlog/mvn101/</loc>
     <lastmod>2025-10-17T15:01:51+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/unemployment-i/</loc>
+    <loc>http://localhost:1313/posts/unemployment-i/</loc>
     <lastmod>2025-09-17T22:37:25+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/cycle/</loc>
+    <loc>http://localhost:1313/posts/cycle/</loc>
     <lastmod>2025-09-13T19:26:23+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/umrah2025/</loc>
+    <loc>http://localhost:1313/posts/umrah2025/</loc>
     <lastmod>2025-09-01T21:51:38+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/travel/</loc>
+    <loc>http://localhost:1313/tags/travel/</loc>
     <lastmod>2025-09-01T21:51:38+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/gallery/</loc>
+    <loc>http://localhost:1313/gallery/</loc>
     <lastmod>2025-08-20T17:06:24+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/gallery/ksa/</loc>
+    <loc>http://localhost:1313/gallery/ksa/</loc>
     <lastmod>2025-08-20T17:06:24+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/photography/</loc>
+    <loc>http://localhost:1313/tags/photography/</loc>
     <lastmod>2025-08-20T17:06:24+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/tags/trip/</loc>
+    <loc>http://localhost:1313/tags/trip/</loc>
     <lastmod>2025-08-20T17:06:24+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/silent-glances/</loc>
+    <loc>http://localhost:1313/posts/silent-glances/</loc>
     <lastmod>2025-08-04T22:09:15+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/who-decides-for-you/</loc>
+    <loc>http://localhost:1313/posts/who-decides-for-you/</loc>
     <lastmod>2025-08-01T21:37:32+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/hbd-my-friend/</loc>
+    <loc>http://localhost:1313/posts/hbd-my-friend/</loc>
     <lastmod>2025-07-29T22:10:04+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/to-see/</loc>
+    <loc>http://localhost:1313/posts/to-see/</loc>
     <lastmod>2025-07-20T22:52:46+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/the-night-you-decide-to-change/</loc>
+    <loc>http://localhost:1313/posts/the-night-you-decide-to-change/</loc>
     <lastmod>2025-06-29T21:22:50+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/be-grateful/</loc>
+    <loc>http://localhost:1313/posts/be-grateful/</loc>
     <lastmod>2025-05-27T21:06:56+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/depressed/</loc>
+    <loc>http://localhost:1313/posts/depressed/</loc>
     <lastmod>2025-05-22T09:26:07+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/deepfake/</loc>
+    <loc>http://localhost:1313/techlog/deepfake/</loc>
     <lastmod>2025-05-04T19:35:55+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/posts/toxic-education-system/</loc>
+    <loc>http://localhost:1313/posts/toxic-education-system/</loc>
     <lastmod>2025-04-22T11:14:25+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/asoc/</loc>
+    <loc>http://localhost:1313/techlog/asoc/</loc>
     <lastmod>2025-04-06T11:51:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/fraud-loan-apps/</loc>
+    <loc>http://localhost:1313/techlog/fraud-loan-apps/</loc>
     <lastmod>2025-02-03T10:58:22+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/projects/beehive/</loc>
+    <loc>http://localhost:1313/projects/beehive/</loc>
     <lastmod>2025-01-23T16:57:43+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/techlog/opensource2024/</loc>
+    <loc>http://localhost:1313/techlog/opensource2024/</loc>
     <lastmod>2024-12-31T21:00:28+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:60271/about/</loc>
+    <loc>http://localhost:1313/about/</loc>
   </url><url>
-    <loc>http://localhost:60271/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
   </url><url>
-    <loc>http://localhost:60271/news/</loc>
+    <loc>http://localhost:1313/news/</loc>
   </url><url>
-    <loc>http://localhost:60271/research/</loc>
+    <loc>http://localhost:1313/research/</loc>
   </url>
 </urlset>

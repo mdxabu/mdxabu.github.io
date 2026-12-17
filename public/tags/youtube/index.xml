@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>YouTube on Mohamed Abdullah</title>
+    <link>http://localhost:1313/tags/youtube/</link>
+    <description>Recent content in YouTube on Mohamed Abdullah</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 23:09:37 +0530</lastBuildDate><atom:link href="http://localhost:1313/tags/youtube/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title> A CLI for Twitch &amp; YouTube Chat</title>
+      <link>http://localhost:1313/techlog/twich/</link>
+      <pubDate>Thu, 17 Dec 2026 23:09:37 +0530</pubDate>
+      
+      <guid>http://localhost:1313/techlog/twich/</guid>
+      
+      <description>&lt;p&gt;&lt;em&gt;How a practical streaming problem became a small terminal client for Twitch
+and YouTube&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;When I stream, I sometimes have only one monitor. I still want to keep an eye
+on chat, but switching away from the game or stream dashboard is distracting,
+and I do not always have another screen available. I wanted a simple chat
+client I could leave in a terminal: one place to read Twitch chat, YouTube
+Live chat, or both.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>

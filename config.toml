@@ -108,7 +108,7 @@ twitterCardType = "summary_large_image"
 
 [params.author]
 favicon = "icons/favicon.svg"                                  # Path to favicon image in static directory
-avatar = "/images/Abu.JPG"                                                                  # External URL for avatar image
+avatar = "https://i.pinimg.com/474x/6d/1f/9e/6d1f9ec207ee90e4c2f0d2e676b06bde.jpg"                 # /images/<img> - it's inside the static folder                                                 # External URL for avatar image
 name = "Mohamed Abdullah (Abu)"
 username = "@mdxabu"
 description = "I’m Abu, This is where I share what I love."

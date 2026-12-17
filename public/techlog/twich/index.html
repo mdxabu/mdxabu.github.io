@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en-us"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title itemprop="name"> A CLI for Twitch &amp; YouTube Chat | Mohamed Abdullah</title>
+<meta property="og:title" content=" A CLI for Twitch &amp; YouTube Chat" />
+<meta name="twitter:title" content=" A CLI for Twitch &amp; YouTube Chat | Mohamed Abdullah" />
+<meta itemprop="name" content=" A CLI for Twitch &amp; YouTube Chat | Mohamed Abdullah" />
+<meta name="application-name" content=" A CLI for Twitch &amp; YouTube Chat | Mohamed Abdullah" />
+<meta property="og:site_name" content="Abu&#39;s Site" />
+
+<meta name="description" content="">
+<meta itemprop="description" content="" />
+<meta property="og:description" content="" />
+<meta name="twitter:description" content="" />
+
+<meta property="og:locale" content="en-us" />
+<meta name="language" content="en-us" />
+
+  <link rel="alternate" hreflang="en-gb" href="http://localhost:1313/techlog/twich/" title="" />
+
+
+<meta itemprop="image" content="https://cdn.theatlantic.com/thumbor/6qfVcgYTpN7FB6ZDTYQTVhvGdAA=/0x104:2000x1229/1600x900/media/img/mt/2017/03/Aristotle1/original.jpg" />
+<meta property="og:image" content="https://cdn.theatlantic.com/thumbor/6qfVcgYTpN7FB6ZDTYQTVhvGdAA=/0x104:2000x1229/1600x900/media/img/mt/2017/03/Aristotle1/original.jpg" />
+<meta name="twitter:image" content="https://cdn.theatlantic.com/thumbor/6qfVcgYTpN7FB6ZDTYQTVhvGdAA=/0x104:2000x1229/1600x900/media/img/mt/2017/03/Aristotle1/original.jpg" />
+<meta name="twitter:image:src" content="https://cdn.theatlantic.com/thumbor/6qfVcgYTpN7FB6ZDTYQTVhvGdAA=/0x104:2000x1229/1600x900/media/img/mt/2017/03/Aristotle1/original.jpg" />
+
+
+
+<meta name="generator" content="Hugo 0.149.0">
+
+    
+    <link rel="canonical" href="http://localhost:1313/techlog/twich/">
+    <link href="/style.min.940a508ac7c89dba7f38780f53daa1a6dd2df1f69e28c90bed5d5776f7a6c7d2.css" rel="stylesheet">
+    <link href="/code-highlight.min.3eb2990339fad21f68457821574099b6aea150c05edb078dc3fbcf165c8b2e34.css" rel="stylesheet">
+
+
+
+
+
+
+  
+
+
+
+
+  
+
+
+
+
+
+
+<meta property="og:title" content=" A CLI for Twitch &amp; YouTube Chat | Mohamed Abdullah" />
+<meta property="og:description" content="How a practical streaming problem became a small terminal client for Twitch and YouTube
+When I stream, I have only one monitor. I still want to keep an eye on …" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="http://localhost:1313/techlog/twich/" />
+
+<meta property="og:image" content="https://cdn.theatlantic.com/thumbor/6qfVcgYTpN7FB6ZDTYQTVhvGdAA=/0x104:2000x1229/1600x900/media/img/mt/2017/03/Aristotle1/original.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+
+
+
+<meta name="twitter:card" content="summary_large_image" />
+
+<meta name="twitter:site" content="@mdxabu" />
+<meta name="twitter:creator" content="@mdxabu" />
+<meta name="twitter:title" content=" A CLI for Twitch &amp; YouTube Chat | Mohamed Abdullah" />
+<meta name="twitter:description" content="How a practical streaming problem became a small terminal client for Twitch and YouTube
+When I stream, I have only one monitor. I still want to keep an eye on …" />
+<meta name="twitter:image" content="https://cdn.theatlantic.com/thumbor/6qfVcgYTpN7FB6ZDTYQTVhvGdAA=/0x104:2000x1229/1600x900/media/img/mt/2017/03/Aristotle1/original.jpg" />
+
+
+
+
+  
+  <link href="/custom.min.48d5e6e8dd881c6ef34fb01454b3cb1ec95ea4159cebd670be839e7510d66ed2.css" rel="stylesheet">
+
+
+
+  
+</head>
+<body data-theme = "light" class="notransition">
+
+<script src="/js/theme.js"></script>
+
+<div class="navbar" role="navigation">
+    <nav class="menu" aria-label="Main Navigation">
+        <a href="http://localhost:1313/" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" 
+viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" 
+stroke-linejoin="round" class="feather feather-home">
+<title>Home</title>
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+<polyline points="9 22 9 12 15 12 15 22"></polyline>
+</svg>
+        </a>
+        <input type="checkbox" id="menu-trigger" class="menu-trigger" />
+        <label for="menu-trigger">
+            <span class="menu-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" stroke="currentColor" fill="none" viewBox="0 0 14 14"><title>Menu</title><path stroke-linecap="round" stroke-linejoin="round" d="M10.595 7L3.40726 7"></path><path stroke-linecap="round" stroke-linejoin="round" d="M10.5096 3.51488L3.49301 3.51488"></path><path stroke-linecap="round" stroke-linejoin="round" d="M10.5096 10.4851H3.49301"></path><path stroke-linecap="round" stroke-linejoin="round" d="M0.5 12.5V1.5C0.5 0.947715 0.947715 0.5 1.5 0.5H12.5C13.0523 0.5 13.5 0.947715 13.5 1.5V12.5C13.5 13.0523 13.0523 13.5 12.5 13.5H1.5C0.947715 13.5 0.5 13.0523 0.5 12.5Z"></path></svg>
+            </span>
+        </label>
+
+        <div class="trigger">
+            <ul class="trigger-container">
+                
+                
+                <li>
+                    <a class="menu-link " href="/">
+                        Home
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link active" href="/techlog/">
+                        Tech Log
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="/projects/">
+                        Projects
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="/research/">
+                        Research
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="/posts/">
+                        Blogs
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="/news/">
+                        News
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="/gallery/">
+                        Gallery
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="/tags/">
+                        Tags
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="https://mdxabu.beehiiv.com">
+                        Subscribe
+                    </a>
+                    
+                </li>
+                
+                
+                
+                
+            </ul>
+            <a id="mode" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" class="mode-sunny" width="21" height="21" viewBox="0 0 14 14" stroke-width="1">
+<title>LIGHT</title><g><circle cx="7" cy="7" r="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></circle><line x1="7" y1="0.5" x2="7" y2="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="2.4" y1="2.4" x2="3.82" y2="3.82" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="0.5" y1="7" x2="2.5" y2="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="2.4" y1="11.6" x2="3.82" y2="10.18" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="7" y1="13.5" x2="7" y2="11.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="11.6" y1="11.6" x2="10.18" y2="10.18" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="13.5" y1="7" x2="11.5" y2="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="11.6" y1="2.4" x2="10.18" y2="3.82" fill="none" stroke-linecap="round" stroke-linejoin="round"></line></g></svg>
+                
+            </a>
+        </div>
+    </nav>
+</div>
+
+<div class="wrapper post">
+    <main class="page-content" aria-label="Content">
+        <article>
+            <header class="header">
+                <h1 class="header-title center"> A CLI for Twitch &amp; YouTube Chat</h1>
+                <style>
+                 
+                .post-meta-center {
+                    text-align: center;
+                    margin-top: 0.5rem;
+                }
+                .post-meta-center .post-meta {
+                    display: block;
+                    color: #666;
+                }
+                .post-tags {
+                    margin-top: 0.5rem;
+                }
+                .post-tags a.post-tag {
+                    display: inline-block;
+                    margin: 0 0.35rem;
+                    color: inherit;
+                    text-decoration: none;
+                }
+                .post-tags a.post-tag:hover {
+                    text-decoration: underline;
+                }
+                </style>
+                
+                
+                
+                
+                <div class="post-meta-center">
+                    <div class="post-meta">
+                        <time datetime="2026-12-17T23:09:37&#43;05:30" itemprop="datePublished"> December 17, 2026 </time>
+                    </div>
+                    
+                    <div class="post-tags">
+                        
+                        <a href="/tags/open-source/" class="post-tag">#Open source</a>
+                        
+                        <a href="/tags/youtube/" class="post-tag">#YouTube</a>
+                        
+                        <a href="/tags/twitch/" class="post-tag">#Twitch</a>
+                        
+                        <a href="/tags/cli/" class="post-tag">#CLI</a>
+                        
+                        <a href="/tags/golang/" class="post-tag">#Golang</a>
+                        
+                    </div>
+                    
+                </div>
+                
+            </header>
+            
+            <div class="tts-controls" data-tts-controls>
+                <button class="tts-button" type="button" data-tts-play aria-controls="article-content" aria-label="Play article">
+                    <svg class="tts-icon tts-icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l10.29-6.86a1 1 0 0 0 0-1.72L9.52 4.28A1 1 0 0 0 8 5.14Z"/></svg>
+                    <svg class="tts-icon tts-icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg>
+                    <span class="tts-visually-hidden" data-tts-play-label>Play</span>
+                </button>
+                <button class="tts-button" type="button" data-tts-stop aria-controls="article-content" aria-label="Stop reading" disabled>
+                    <svg class="tts-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg>
+                    <span class="tts-visually-hidden">Stop</span>
+                </button>
+            </div>
+            
+            
+            <div class="page-content" id="article-content" data-tts-content>
+                <p><em>How a practical streaming problem became a small terminal client for Twitch
+and YouTube</em></p>
+<p>When I stream, I have only one monitor. I still want to keep an eye
+on chat, but switching away from the game or stream dashboard is distracting,
+and I do not always have another screen available. I wanted a simple chat
+client I could leave in a terminal: one place to read Twitch chat, YouTube
+Live chat, or both.</p>
+<p>That is why I built <strong>twich</strong>. The goal was to enter a channel name or stream
+identifier and start reading public chat without signing in or configuring
+developer credentials. This post walks through the design, how the two chat
+sources reach the terminal, and the trade-offs behind the implementation.</p>
+<h2 id="what-no-sign-in-or-api-key-means-here">What “no sign-in or API key” means here</h2>
+<p>The project does not ask the streamer or viewer to provide an account, OAuth
+token, or developer API key. It uses Twitch&rsquo;s anonymous IRC connection for
+public channel chat. For YouTube, it fetches the channel&rsquo;s public live page to
+find the active video ID, then uses the Python <code>pytchat</code> package to read that
+video&rsquo;s live chat.</p>
+<p>So “no API key” is an accurate description of the user setup; “no network
+interfaces or APIs involved” would not be. The client still makes network
+requests and depends on public service behavior. In particular, YouTube page
+parsing and third-party chat retrieval are not a guarantee of stable,
+officially supported access. A platform change can break them, and private or
+otherwise restricted streams are outside the project&rsquo;s scope.</p>
+<h2 id="the-shape-of-the-solution">The shape of the solution</h2>
+<p>The command-line interface is written in Go with Cobra. Its <code>chat</code> command
+accepts either or both sources:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">twich chat --twitch streamer_name --youtube @channel
+</span></span><span class="line"><span class="cl">twich chat -t streamer_name
+</span></span><span class="line"><span class="cl">twich chat -y https://www.youtube.com/@channel
+</span></span><span class="line"><span class="cl">twich chat -y JFfPyuo67E8
+</span></span></code></pre></div><p>For YouTube, the input can be a channel handle, a channel URL, or a video ID.
+When given a channel, the client looks for its current live stream. Twitch
+only needs a channel username. Neither source requires credentials.</p>
+<p>At a high level, the data flow looks like this:</p>
+<p><figure class="image-figure">
+  <img src="/images/twich/twich-flow.png" alt=""  loading="lazy"></figure>
+</p>
+<p>The two sources are started independently, so a user can choose Twitch,
+YouTube, or both. Each source produces messages asynchronously, and the Go
+process brings them together at the terminal rather than trying to combine
+them through a separate server or database.</p>
+<h2 id="twitch-anonymous-irc">Twitch: anonymous IRC</h2>
+<p>The Go code uses <code>go-twitch-irc</code> and constructs a <code>NewAnonymousClient</code>. It
+registers a callback for incoming private-message events, joins the requested
+channel, and connects. The callback takes the display name and message text
+and sends them to the shared formatter.</p>
+<p>This keeps the Twitch side lightweight: no account setup or token handling is
+needed for reading public chat. It also means the tool is a reader, not a
+moderation client. It does not authenticate as a moderator, send messages, or
+provide privileged channel features.</p>
+<h2 id="youtube-resolve-first-then-read">YouTube: resolve first, then read</h2>
+<p>A YouTube handle is not itself the live chat identifier. The Python proxy
+bridges that gap in two steps:</p>
+<ol>
+<li>It normalizes a channel input into a <code>/live</code> page URL (or accepts an
+11-character video ID directly).</li>
+<li>It fetches the page with <code>httpx</code>, follows redirects, and searches the HTML
+for a video ID. The current implementation checks a canonical watch URL,
+embedded <code>videoId</code> data, and a <code>/watch?v=</code> URL.</li>
+<li>It passes the resolved ID to <code>pytchat</code>, polls while the chat is alive, and
+writes each author/message pair as a JSON line to standard output.</li>
+</ol>
+<p>The Go process reads those JSON lines, decodes them, and sends the messages to
+the same formatter used for Twitch. This small line-oriented boundary keeps
+the two implementations loosely coupled: Python owns YouTube-specific page
+and chat handling, while Go owns the CLI and terminal presentation.</p>
+<h2 id="why-combine-go-and-python">Why combine Go and Python?</h2>
+<p>Go fits the command-line coordinator well. Cobra handles flags and help, and
+goroutines make it straightforward to listen to both sources at the same
+time. The Twitch IRC dependency is also available directly as a Go library.</p>
+<p>For YouTube, the project reuses <code>pytchat</code> rather than implementing a chat
+client from scratch. The Python script is embedded in the Go binary with
+<code>go:embed</code>, so users do not need to locate a separate proxy script. When
+YouTube chat is requested, Go writes the embedded script to a temporary file
+and starts it with <code>python3</code>.</p>
+<p>Embedding the script simplifies distribution, but it does not make the
+application a completely self-contained executable: YouTube support still
+needs Python 3 and the packages in <code>requirements.txt</code>. Twitch-only use does
+not need the Python runtime. The Docker image packages both runtimes and
+dependencies together for containerized use.</p>
+<h2 id="keeping-concurrent-output-readable">Keeping concurrent output readable</h2>
+<p>Messages from both services can arrive close together. The formatter adds a
+local receive-time timestamp, a source label (<code>[TW]</code> or <code>[YT]</code>), a username,
+and the message text. It uses different colors for the two platforms and
+assigns a color to each observed username, helping distinguish speakers in a
+busy terminal.</p>
+<p>A mutex protects the final terminal write so messages do not print on top of
+one another. The timestamp is when this program receives and prints a message,
+not a timestamp supplied by the originating platform.</p>
+<h2 id="installation-and-docker">Installation and Docker</h2>
+<p>To build from source, install Go 1.25.5 or later. You also need Python 3 and
+the project dependencies if you plan to read YouTube chat:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">python3 -m pip install -r requirements.txt
+</span></span><span class="line"><span class="cl">go build -o twich .
+</span></span><span class="line"><span class="cl">./twich chat --twitch streamer_name --youtube @channel
+</span></span></code></pre></div><p>The Dockerfile builds the Go executable in a Go builder image, then copies it
+into a smaller Python runtime image and installs the Python requirements.
+After building the image, the same CLI arguments can be passed to it:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">docker build -t twich .
+</span></span><span class="line"><span class="cl">docker run --rm -it twich chat --twitch streamer_name --youtube @channel
+</span></span></code></pre></div><p>This makes the container convenient when the host does not have Go or Python
+installed. It still needs outbound network access to the selected chat
+services.</p>
+<h2 id="trade-offs-and-current-limitations">Trade-offs and current limitations</h2>
+<p>This project optimizes for a small, low-friction reader rather than a complete
+streaming dashboard. That keeps the interface simple, but there are important
+limitations:</p>
+<ul>
+<li>YouTube channel lookup depends on the structure of a public webpage. The
+implementation uses regular expressions against page HTML, which can change
+without notice.</li>
+<li>YouTube chat depends on <code>pytchat</code> and the service behavior it relies on.
+Neither that dependency nor the page structure should be treated as a
+permanent public API contract.</li>
+<li>The client is read-only and targets public live chat. It does not handle
+private streams, moderation, sending messages, or account-specific access.</li>
+<li>The Go process is designed to keep running while chat is active. More
+graceful cancellation, reconnect behavior, and clearer reporting of Python
+proxy failures would improve long-running reliability.</li>
+<li>The current terminal output is intentionally simple; it does not provide
+filtering, search, message history, or a configurable layout.</li>
+</ul>
+<p>These are useful boundaries for a first version, not reasons to hide the
+implementation&rsquo;s dependencies. A sensible next step would be to improve
+failure reporting and shutdown behavior, then add integration tests around
+input resolution and the subprocess message format.</p>
+<h2 id="why-build-it">Why build it?</h2>
+<p>The project started with a personal constraint: I wanted to stream and read
+chat without needing a second monitor. Building a small CLI let me turn that
+constraint into a focused tool. It also made the architecture tangible:
+connect to one source, resolve another source&rsquo;s live identifier, normalize
+both into a common message shape, and present them in one place.</p>
+<p>That is the core of <strong>twich</strong>: not a replacement for a full creator dashboard,
+but a compact companion for keeping public Twitch and YouTube chat visible
+from the terminal.</p>
+<p>YouTube chat fetching is still under development, but it works fine for Twitch!</p>
+<blockquote>
+<p>If you like this project, please consider sponsoring me. Your support motivates me to build more projects like this!</p></blockquote>
+<iframe src="https://github.com/sponsors/mdxabu/button" title="Sponsor mdxabu" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe>
+            </div>
+            
+
+
+
+
+  
+
+
+
+  
+  
+  
+  
+
+  
+  <section class="other-blogs">
+    <h3 class="other-blogs__heading">Other Blogs</h3>
+    <ul class="other-blogs__list">
+      
+      <li class="other-blogs__item">
+        <a href="/techlog/ripe-atlas/" class="other-blogs__link">
+          <span class="other-blogs__title">RIPE Atlas Deep Dive: Probes, Measurements, Internet Cartography, and Cool Things You Can Build</span>
+          
+          
+        </a>
+      </li>
+      
+      <li class="other-blogs__item">
+        <a href="/techlog/ai-lazy/" class="other-blogs__link">
+          <span class="other-blogs__title">How AI Makes Developers Lazy and Dependent, And How to Come Out of It</span>
+          
+          
+        </a>
+      </li>
+      
+    </ul>
+  </section>
+  
+
+
+            
+            
+            
+        </article><hr style="margin-top: 40px; margin-bottom: 40px" />
+<script
+    src="https://giscus.app/client.js"
+    data-repo="mdxabu/mdxabu.github.io"
+    data-repo-id="R_kgDOLs5FtQ"
+    data-category="Blogs"
+    data-category-id="DIC_kwDOLs5Ftc4CrYy-"
+    data-mapping="pathname"
+    data-strict="0"
+    data-emit-metadata="0"
+    data-input-position="top"
+    data-theme="light_protanopia"
+    data-lang="en"
+    crossorigin="anonymous"
+    async
+></script></main>
+</div>
+<footer class="footer">
+    <span class="footer_item"> </span>
+    &nbsp;
+
+    <div class="footer_social-icons">
+<a href="/index.xml" target="_blank" rel="noopener noreferrer me"
+    title="Rss">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 11a9 9 0 0 1 9 9" />
+    <path d="M4 4a16 16 0 0 1 16 16" />
+    <circle cx="5" cy="19" r="1" />
+</svg>
+</a>
+<a href="https://github.com/mdxabu" target="_blank" rel="noopener noreferrer me"
+    title="Github">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path
+        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+    </path>
+</svg>
+</a>
+<a href="https://x.com/intent/user?screen_name=mdxabu" target="_blank" rel="noopener noreferrer me"
+    title="X">
+    <svg viewBox="0 0 1200 1227" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path
+        d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z"/>
+</svg>
+</a>
+<a href="https://bsky.app/profile/mdxabu.com" target="_blank" rel="noopener noreferrer me"
+    title="Bluesky">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path
+    d="M11.999,10.236c0.321,-0.524 0.916,-1.507 1.405,-2.376c0.755,-1.344 1.692,-2.852 2.869,-4.028c1.283,-1.281 2.845,-2.171 4.739,-2.171c1.144,-0 1.864,0.585 2.299,1.497c0.486,1.017 0.545,2.551 0.51,3.883c-0.051,1.945 -0.232,3.337 -0.505,4.275c-0.229,0.786 -0.543,1.303 -0.878,1.615c-0.892,0.833 -1.8,1.263 -2.634,1.484c0.029,0.018 0.056,0.036 0.084,0.055c0.528,0.367 0.823,0.79 1.081,1.107c0.648,0.794 0.644,1.795 0.23,2.784c-0.481,1.151 -1.533,2.279 -2.12,2.773c-1.389,1.171 -2.506,1.362 -3.383,1.133c-0.88,-0.23 -1.59,-0.932 -2.156,-1.826c-0.45,-0.71 -0.817,-1.537 -1.176,-2.186c-0.115,-0.208 -0.302,-0.455 -0.406,-0.587c-0.02,0.019 -0.04,0.04 -0.056,0.058c-0.121,0.145 -0.234,0.328 -0.349,0.531c-0.363,0.644 -0.721,1.463 -1.157,2.166c-0.555,0.895 -1.252,1.597 -2.12,1.825c-0.863,0.227 -1.97,0.037 -3.363,-1.136c-0.586,-0.494 -1.638,-1.622 -2.119,-2.773c-0.414,-0.989 -0.418,-1.99 0.229,-2.784c0.258,-0.317 0.554,-0.74 1.082,-1.106c0.027,-0.019 0.055,-0.038 0.084,-0.056c-0.834,-0.221 -1.742,-0.651 -2.634,-1.484c-0.335,-0.312 -0.649,-0.829 -0.878,-1.615c-0.273,-0.938 -0.454,-2.33 -0.505,-4.275c-0.036,-1.332 0.024,-2.866 0.509,-3.883c0.435,-0.912 1.156,-1.497 2.3,-1.497c2.32,0 4.109,1.203 5.494,2.808c1.272,1.474 2.195,3.283 2.9,4.643c0.231,0.447 0.436,0.84 0.624,1.146Zm-0.01,5.653l0.296,0.031l0.271,0.086c0.208,0.088 0.413,0.229 0.607,0.428c0.455,0.467 0.882,1.369 1.36,2.284c0.249,0.477 0.518,0.958 0.841,1.339c0.231,0.274 0.483,0.502 0.805,0.569c0.488,0.103 1.052,-0.157 1.811,-0.797c0.452,-0.38 1.274,-1.239 1.645,-2.126c0.155,-0.371 0.265,-0.75 0.022,-1.048c-0.179,-0.22 -0.366,-0.529 -0.732,-0.783c-0.536,-0.372 -1.356,-0.51 -1.905,-0.654c-0.405,-0.106 -0.715,-0.234 -0.88,-0.355l-0.284,-0.303l-0.135,-0.367l-0.008,-0.211l0.035,-0.196l0.078,-0.195l0.142,-0.209l0.198,-0.181l0.296,-0.154c0.151,-0.055 0.348,-0.092 0.587,-0.104c0.815,-0.042 2.571,0.294 4.235,-1.259c0.171,-0.159 0.288,-0.445 0.404,-0.845c0.246,-0.843 0.391,-2.096 0.438,-3.843c0.024,-0.91 0.026,-1.938 -0.208,-2.738c-0.142,-0.486 -0.367,-0.891 -0.896,-0.891c-1.675,0 -2.974,0.983 -4.031,2.21c-1.179,1.369 -2.058,3.057 -2.752,4.321c-0.483,0.88 -0.902,1.573 -1.25,1.916c-0.088,0.086 -0.174,0.157 -0.257,0.214l-0.221,0.125l-0.228,0.078l-0.267,0.031l-0.274,-0.034l-0.231,-0.083l-0.219,-0.132c-0.081,-0.058 -0.164,-0.131 -0.248,-0.22c-0.327,-0.343 -0.718,-1.037 -1.174,-1.917c-0.654,-1.262 -1.497,-2.948 -2.676,-4.314c-1.067,-1.236 -2.417,-2.217 -4.203,-2.217c-0.53,0 -0.754,0.405 -0.896,0.891c-0.234,0.8 -0.232,1.828 -0.208,2.738c0.046,1.747 0.192,3 0.438,3.843c0.116,0.4 0.233,0.686 0.403,0.845c1.665,1.553 3.421,1.217 4.235,1.259c0.24,0.012 0.437,0.049 0.588,0.104l0.295,0.154l0.199,0.181l0.142,0.209l0.078,0.195l0.035,0.196l-0.009,0.211l-0.135,0.368l-0.283,0.303c-0.165,0.12 -0.476,0.248 -0.88,0.355c-0.549,0.144 -1.369,0.281 -1.905,0.653c-0.366,0.254 -0.554,0.564 -0.732,0.783c-0.243,0.298 -0.133,0.677 0.022,1.048c0.371,0.887 1.193,1.746 1.645,2.127c0.757,0.637 1.311,0.9 1.789,0.8c0.311,-0.066 0.55,-0.29 0.772,-0.557c0.315,-0.381 0.577,-0.86 0.822,-1.337c0.394,-0.763 0.752,-1.521 1.138,-2.01c0.431,-0.544 0.929,-0.815 1.455,-0.815Z" style="fill-rule:nonzero;"/>
+</svg>
+</a>
+<a href="https://linkedin.com/in/mdxabu" target="_blank" rel="noopener noreferrer me"
+    title="Linkedin">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+    <rect x="2" y="9" width="4" height="12"></rect>
+    <circle cx="4" cy="4" r="2"></circle>
+</svg>
+</a>
+<a href="mailto:me.mdxabu@gmail.com" target="_blank" rel="noopener noreferrer me"
+    title="Email">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 21" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+    <polyline points="22,6 12,13 2,6"></polyline>
+</svg>
+</a>
+<a href="https://twitch.tv/mdxabu" target="_blank" rel="noopener noreferrer me"
+    title="Twitch">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 2H3v16h5v4l4-4h5l4-4V2zm-10 9V7m5 4V7"></path>
+</svg>
+</a>
+<a href="https://discord.gg/nwhpV5kbRq" target="_blank" rel="noopener noreferrer me"
+    title="Discord">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="20 15 205 190" fill="currentColor" stroke="none">
+    <path
+        d="M104.4 103.9c-5.7 0-10.2 5-10.2 11.1s4.6 11.1 10.2 11.1c5.7 0 10.2-5 10.2-11.1.1-6.1-4.5-11.1-10.2-11.1zM140.9 103.9c-5.7 0-10.2 5-10.2 11.1s4.6 11.1 10.2 11.1c5.7 0 10.2-5 10.2-11.1s-4.5-11.1-10.2-11.1z" />
+    <path
+        d="M189.5 20h-134C44.2 20 35 29.2 35 40.6v135.2c0 11.4 9.2 20.6 20.5 20.6h113.4l-5.3-18.5 12.8 11.9 12.1 11.2 21.5 19V40.6c0-11.4-9.2-20.6-20.5-20.6zm-38.6 130.6s-3.6-4.3-6.6-8.1c13.1-3.7 18.1-11.9 18.1-11.9-4.1 2.7-8 4.6-11.5 5.9-5 2.1-9.8 3.5-14.5 4.3-9.6 1.8-18.4 1.3-25.9-.1-5.7-1.1-10.6-2.7-14.7-4.3-2.3-.9-4.8-2-7.3-3.4-.3-.2-.6-.3-.9-.5-.2-.1-.3-.2-.4-.3-1.8-1-2.8-1.7-2.8-1.7s4.8 8 17.5 11.8c-3 3.8-6.7 8.3-6.7 8.3-22.1-.7-30.5-15.2-30.5-15.2 0-32.2 14.4-58.3 14.4-58.3 14.4-10.8 28.1-10.5 28.1-10.5l1 1.2c-18 5.2-26.3 13.1-26.3 13.1s2.2-1.2 5.9-2.9c10.7-4.7 19.2-6 22.7-6.3.6-.1 1.1-.2 1.7-.2 6.1-.8 13-1 20.2-.2 9.5 1.1 19.7 3.9 30.1 9.6 0 0-7.9-7.5-24.9-12.7l1.4-1.6s13.7-.3 28.1 10.5c0 0 14.4 26.1 14.4 58.3 0 0-8.5 14.5-30.6 15.2z" />
+</svg>
+</a>
+</div>
+    <small class="footer_copyright">
+        © 2026 @mdxabu.
+        
+    </small>
+</footer><a href="#" title="Go to top" id="totop">
+    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" stroke="currentColor" viewBox="0 96 960 960">
+    <path d="M283 704.739 234.261 656 480 410.261 725.739 656 677 704.739l-197-197-197 197Z"/>
+</svg>
+
+</a>
+
+
+    
+
+
+
+
+
+
+
+    
+    
+        
+    
+
+    
+    
+        
+    
+
+    
+    
+        
+    
+
+
+
+    
+    <script async src="http://localhost:1313/js/main.js" ></script>
+
+    
+        
+        <script async src="http://localhost:1313/js/custom.js" ></script>
+    
+
+</body>
+    <head>
+  <head>
+
+
+
+</html>
