@@ -188,6 +188,8 @@ from the terminal.
 
 YouTube chat fetching is still under development, but it works fine for Twitch!
 
+[Github Repo](https://github.com/mdxabu/twich)
+
 
 > If you like this project, please consider sponsoring me. Your support motivates me to build more projects like this!
 
