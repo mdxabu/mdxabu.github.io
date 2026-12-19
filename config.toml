@@ -55,7 +55,7 @@ weight = 40
 
 [[menu.main]]
 pageRef = "posts"
-name = 'Blogs'
+name = 'Musings'
 url = '/posts/'
 weight = 50
 
