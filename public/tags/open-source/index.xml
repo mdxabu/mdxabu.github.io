@@ -16,7 +16,7 @@
       
       <description>&lt;p&gt;&lt;em&gt;How a practical streaming problem became a small terminal client for Twitch
 and YouTube&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;When I stream, I sometimes have only one monitor. I still want to keep an eye
+&lt;p&gt;When I stream, I have only one monitor. I still want to keep an eye
 on chat, but switching away from the game or stream dashboard is distracting,
 and I do not always have another screen available. I wanted a simple chat
 client I could leave in a terminal: one place to read Twitch chat, YouTube

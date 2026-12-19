@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/posts/grief/</loc>
+    <lastmod>2026-12-19T21:38:51+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/mental-health/</loc>
+    <lastmod>2026-12-19T21:38:51+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-19T21:38:51+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-19T21:38:51+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/slice-of-life/</loc>
+    <lastmod>2026-12-19T21:38:51+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-19T21:38:51+05:30</lastmod>
+  </url><url>
     <loc>http://localhost:1313/techlog/twich/</loc>
     <lastmod>2026-12-17T23:09:37+05:30</lastmod>
   </url><url>
@@ -11,13 +29,7 @@
     <loc>http://localhost:1313/tags/golang/</loc>
     <lastmod>2026-12-17T23:09:37+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/open-source/</loc>
-    <lastmod>2026-12-17T23:09:37+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2026-12-17T23:09:37+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/techlog/</loc>
@@ -30,15 +42,6 @@
     <lastmod>2026-12-17T23:09:37+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/choose-yourself/</loc>
-    <lastmod>2026-12-13T00:09:43+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/mental-health/</loc>
-    <lastmod>2026-12-13T00:09:43+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-12-13T00:09:43+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/slice-of-life/</loc>
     <lastmod>2026-12-13T00:09:43+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/acceptance/</loc>

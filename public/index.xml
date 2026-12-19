@@ -6,7 +6,22 @@
     <description>Recent content on Mohamed Abdullah</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:09:37 +0530</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 21:38:51 +0530</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grief</title>
+      <link>http://localhost:1313/posts/grief/</link>
+      <pubDate>Sat, 19 Dec 2026 21:38:51 +0530</pubDate>
+      
+      <guid>http://localhost:1313/posts/grief/</guid>
+      
+      <description>&lt;iframe data-testid=&#34;embed-iframe&#34; style=&#34;border-radius:12px&#34; src=&#34;https://open.spotify.com/embed/track/7yC1NItUuRiNeffxk21Ldb?utm_source=generator&amp;si=a4b74b3ab6f14af4&#34; width=&#34;100%&#34; height=&#34;152&#34; frameBorder=&#34;0&#34; allowfullscreen=&#34;&#34; allow=&#34;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture&#34; loading=&#34;lazy&#34;&gt;&lt;/iframe&gt;
+&lt;p&gt;It&amp;rsquo;s been around a year and a half of unemployment.&lt;/p&gt;
+&lt;p&gt;I used to be someone who was always excited about doing something, exploring new things, meeting people, and finding something meaningful to spend my time on. I had so many expectations for myself and so many little dreams about how things would turn out.&lt;/p&gt;
+&lt;p&gt;But somewhere along the way, things started falling apart.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;ve tried. I&amp;rsquo;ve genuinely tried. I&amp;rsquo;ve put in effort, taken chances, faced rejection, and kept convincing myself that something good would eventually happen. Every time something didn&amp;rsquo;t work out, I told myself to try again. Maybe the next opportunity would be different. Maybe things would finally fall into place.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title> A CLI for Twitch &amp; YouTube Chat</title>
       <link>http://localhost:1313/techlog/twich/</link>
